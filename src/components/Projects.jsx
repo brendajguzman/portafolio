@@ -1,218 +1,227 @@
-import { ExternalLink, GitFork } from "lucide-react";
+import { ExternalLink, GitFork, Sparkles } from "lucide-react";
 
 const projects = [
   {
-  title: 'ERP Empresarial Multiempresa',
-  image: `${import.meta.env.BASE_URL}images/erp.png`,
-  desc: 'Participé en el diseño, desarrollo y mantenimiento de un sistema ERP empresarial multiempresa, implementando soluciones Full Stack para optimizar procesos administrativos y operativos. Colaboré en el análisis de requerimientos, desarrollo de módulos para compras, ventas, inventarios, clientes, proveedores y recursos humanos, así como en la creación de interfaces web responsivas, integración de APIs internas, optimización de consultas SQL, generación de documentos PDF y mejora continua de la plataforma.',
-  stack: [
-    'PHP',
-    'JavaScript (ES6+)',
-    'React',
-    'HTML5',
-    'CSS3',
-    'Tailwind CSS',
-    'Bootstrap',
-    'MySQL',
-    'REST APIs',
-    'MVC',
-    'Git'
-  ],
-  demo: null,
-  github: null,
-  featured: true,
-},
-
-{
-  title: 'Estudio Binario',
-  image: `${import.meta.env.BASE_URL}images/estudio_binario.png`,
-  desc: 'Fundación y desarrollo de un estudio especializado en soluciones web, productos digitales y diseño de experiencias enfocadas en negocios y emprendedores.',
-  stack: [
-    'Desarrollo',
-    'Landing Pages',
-    'E-Commerce',
-    'Desarrollo a medida',
-  ],
-  demo: 'https://estudiobinariomx.com/',
-  github: null,
-},
-
-{
-  title: 'Invitaciones Digitales (SaaS)',
-  image: `${import.meta.env.BASE_URL}images/invitaciones.png`,
-  desc: 'Desarrollo de una plataforma SaaS para la creación y gestión de invitaciones digitales personalizadas con URLs únicas para cada evento. Implementé arquitectura Full Stack con Laravel, Inertia y React, incluyendo confirmación de asistencia (RSVP), panel administrativo, gestión de invitados, diseño responsive y una estructura preparada para comercializar invitaciones mediante subdominios y slugs personalizados.',
-  stack: [
-    'Laravel',
-    'React',
-    'Inertia',
-    'TypeScript',
-    'PHP',
-    'MySQL',
-    'Tailwind CSS',
-    'Vite',
-    'REST APIs',
-  ],
-  demo: 'https://TU-URL.com',
-  github: null,
-  featured: true,
-},
-
-{
-  title: 'Mañana Rica',
-  image: `${import.meta.env.BASE_URL}images/manana_rica.png`,
-  desc: 'Diseño y desarrollo del sitio web para una marca de desayunos sorpresa, enfocado en conversión y experiencia de usuario. Implementé una interfaz moderna y responsive con selección de paquetes, extras personalizados, flujo de pedido mediante WhatsApp, optimización visual y una estructura preparada para futuras integraciones de pagos y administración de pedidos.',
-  stack: [
-    'React',
-    'JavaScript',
-    'Tailwind CSS',
-    'HTML5',
-    'CSS3',
-    'UX/UI',
-    'Responsive Design',
-  ],
-  demo: 'https://TU-URL-MANANARICA.com',
-  github: null,
-},
-
+    title: "Mañana Rica",
+    image: `${import.meta.env.BASE_URL}images/manana_rica.png`,
+    desc: "Sitio web para una marca de desayunos sorpresa en Morelia. Incluye paquetes personalizados, extras y pedidos directos por WhatsApp.",
+    stack: ["React", "JavaScript", "Tailwind CSS", "UX/UI"],
+    demo: "https://mananarica.com/",
+    github: null,
+    featured: true,
+  },
   {
-  title: 'Plataformas Digitales Institucionales',
-  image: `${import.meta.env.BASE_URL}images/liceo.png`,
-  desc: 'Administración, mantenimiento y mejora continua de plataformas digitales orientadas a procesos académicos y administrativos. Participé en la optimización de sitios web, gestión de CRM institucional, automatización de procesos, análisis de información y desarrollo de mejoras funcionales para optimizar la experiencia de usuarios y la gestión institucional.',
-  stack: [
-    'WordPress',
-    'HTML5',
-    'CSS3',
-    'JavaScript',
-    'CRM',
-    'UX/UI',
-  ],
-  demo: 'https://www.liceomichoacano.edu.mx/',
-  github: null,
-},
-
- {
-  title: 'LIQ Cursos',
-  image: `${import.meta.env.BASE_URL}images/liq.png`,
-  desc: 'Desarrollo, mantenimiento y actualización de un sitio web corporativo enfocado en la promoción de cursos y servicios digitales. Implementación de mejoras funcionales, optimización de contenido y mantenimiento continuo de la plataforma para mejorar la experiencia del usuario.',
-  stack: [
-    'WordPress',
-    'PHP',
-    'HTML5',
-    'CSS3',
-    'JavaScript',
-  ],
-  demo: 'https://liq.com.mx/',
-  github: null,
-},
-
+    title: "Estudio Binario",
+    image: `${import.meta.env.BASE_URL}images/estudio_binario.png`,
+    desc: "Estudio de desarrollo enfocado en crear sitios web, tiendas en línea y soluciones digitales a medida para negocios y emprendedores.",
+    stack: ["Desarrollo web", "Landing Pages", "E-Commerce"],
+    demo: "https://estudiobinariomx.com/",
+    github: null,
+    featured: true,
+  },
   {
-  title: 'Cumbre Clima',
-  image: `${import.meta.env.BASE_URL}images/cumbreclima.png`,
-  desc: 'Participación en el desarrollo, mantenimiento y actualización del sitio web institucional, implementando mejoras funcionales y optimizando la presentación del contenido para ofrecer una mejor experiencia de navegación.',
-  stack: [
-    'WordPress',
-    'HTML5',
-    'CSS3',
-    'JavaScript',
-  ],
-  demo: 'https://cumbreclima.com.mx/',
-  github: null,
-},
-
+    title: "Invitaciones Digitales (SaaS)",
+    image: `${import.meta.env.BASE_URL}images/invitaciones.png`,
+    desc: "Plataforma web para crear y gestionar invitaciones digitales para eventos.",
+    stack: ["React", "Laravel", "PHP", "MySQL", "Tailwind CSS"],
+    demo: null,
+    github: "https://github.com/brendajguzman/InvitacionesByF",
+    featured: true,
+  },
   {
-  title: 'Conservatorio de las Rosas',
-  image: `${import.meta.env.BASE_URL}images/conservatorio.png`,
-  desc: 'Desarrollo, mantenimiento y mejora continua de plataformas web institucionales, implementando nuevas funcionalidades, optimizando contenido y colaborando con distintas áreas para atender requerimientos y mejorar la experiencia de usuario.',
-  stack: [
-    'WordPress',
-    'HTML5',
-    'CSS3',
-    'JavaScript',
-  ],
-  demo: 'https://www.conservatoriodelasrosas.edu.mx/Web/',
-  github: null,
-},
- {
-  title: 'Sitio Web Corporativo',
-  image: `${import.meta.env.BASE_URL}images/conti.png`,
-  desc: 'Participación en el desarrollo, mantenimiento y evolución del sitio web corporativo, colaborando en la implementación de interfaces web, funcionalidades dinámicas y mejoras continuas para fortalecer la presencia digital de la empresa.',
-  stack: [
-    'PHP',
-    'HTML5',
-    'CSS3',
-    'JavaScript',
-    'Responsive Design',
-  ],
-  demo: 'https://contipapelerias.com.mx/',
-  github: null,
-},
-{
-  title: 'Portafolio Profesional',
-  image: `${import.meta.env.BASE_URL}images/portafolio.png`,
-  desc: 'Portafolio web desarrollado para presentar mi experiencia profesional, proyectos, tecnologías y habilidades como desarrolladora Full Stack. Construido con React y enfocado en una interfaz moderna, responsiva y optimizada para reclutadores y empresas.',
-  stack: [
-    'React',
-    'JavaScript (ES6+)',
-    'HTML5',
-    'CSS3',
-    'Tailwind CSS',
-    'Vite',
-  ],
-  demo: '#',
-  github: 'https://github.com/brendajguzman',
-},
-]
+    title: "ERP Empresarial Multiempresa",
+    image: `${import.meta.env.BASE_URL}images/erp.png`,
+    desc: "Sistema ERP para administrar compras, ventas, inventarios, clientes, proveedores y procesos empresariales.",
+    stack: ["PHP", "React", "JavaScript", "MySQL", "REST APIs"],
+    demo: null,
+    github: null,
+  },
+  {
+    title: "Plataformas Digitales Institucionales",
+    image: `${import.meta.env.BASE_URL}images/liceo.png`,
+    desc: "Mantenimiento y mejora de plataformas académicas y administrativas, sitios web y herramientas de gestión institucional.",
+    stack: ["WordPress", "HTML5", "CSS3", "JavaScript", "CRM"],
+    demo: "https://www.liceomichoacano.edu.mx/",
+    github: null,
+  },
+  {
+    title: "LIQ Cursos",
+    image: `${import.meta.env.BASE_URL}images/liq.png`,
+    desc: "Desarrollo y mantenimiento de un sitio web para promocionar cursos y servicios digitales.",
+    stack: ["WordPress", "PHP", "HTML5", "CSS3", "JavaScript"],
+    demo: "https://liq.com.mx/",
+    github: null,
+  },
+  {
+    title: "Cumbre Clima",
+    image: `${import.meta.env.BASE_URL}images/cumbreclima.png`,
+    desc: "Actualización y mantenimiento de un sitio web institucional, con mejoras de contenido y navegación.",
+    stack: ["WordPress", "HTML5", "CSS3", "JavaScript"],
+    demo: "https://cumbreclima.com.mx/",
+    github: null,
+  },
+  {
+    title: "Conservatorio de las Rosas",
+    image: `${import.meta.env.BASE_URL}images/conservatorio.png`,
+    desc: "Mantenimiento y desarrollo de mejoras para plataformas web institucionales y sus funcionalidades.",
+    stack: ["WordPress", "HTML5", "CSS3", "JavaScript"],
+    demo: "https://www.conservatoriodelasrosas.edu.mx/Web/",
+    github: null,
+  },
+  {
+    title: "Sitio Web Corporativo",
+    image: `${import.meta.env.BASE_URL}images/conti.png`,
+    desc: "Colaboración en el desarrollo y evolución de un sitio web corporativo, con interfaces y funcionalidades dinámicas.",
+    stack: ["PHP", "HTML5", "CSS3", "JavaScript"],
+    demo: "https://contipapelerias.com.mx/",
+    github: null,
+  },
+  {
+    title: "Portafolio Profesional",
+    image: `${import.meta.env.BASE_URL}images/portafolio.png`,
+    desc: "Sitio personal para presentar mi experiencia, proyectos, habilidades y tecnologías como desarrolladora Full Stack.",
+    stack: ["React", "JavaScript", "Tailwind CSS", "Vite"],
+    demo: null,
+    github: "https://github.com/brendajguzman",
+  },
+];
+
 export default function Projects() {
   return (
     <section id="proyectos" className="py-24 bg-surface/30">
-      <div className="max-w-5xl mx-auto px-6">
-        <h2 className="font-display text-3xl font-bold text-text mb-2">Proyectos</h2>
-        <div className="w-10 h-1 bg-primary rounded mb-12" />
+      <style>{`
+        @keyframes projectAppear {
+          from {
+            opacity: 0;
+            transform: translateY(24px);
+          }
+          to {
+            opacity: 1;
+            transform: translateY(0);
+          }
+        }
+
+        .project-enter {
+          opacity: 0;
+          animation: projectAppear 0.65s ease forwards;
+        }
+
+        .project-card {
+          transition: transform 0.3s ease, box-shadow 0.3s ease,
+            border-color 0.3s ease;
+          border: 1px solid transparent;
+        }
+
+        .project-card:hover {
+          transform: translateY(-7px);
+          box-shadow: 0 16px 35px rgba(0, 0, 0, 0.10);
+          border-color: var(--color-primary, currentColor);
+        }
+
+        .project-image {
+          transition: transform 0.5s ease;
+        }
+
+        .project-card:hover .project-image {
+          transform: scale(1.05);
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          .project-enter {
+            opacity: 1;
+            animation: none;
+          }
+          .project-card,
+          .project-image {
+            transition: none;
+          }
+        }
+      `}</style>
+
+      <div className="max-w-6xl mx-auto px-6">
+        <div className="mb-12">
+          <p className="text-accent text-sm font-medium tracking-widest uppercase mb-2">
+            Mi trabajo
+          </p>
+          <h2 className="font-display text-3xl md:text-4xl font-bold text-text mb-3">
+            Proyectos
+          </h2>
+          <p className="text-text/60 text-sm max-w-xl">
+            Una selección de proyectos y soluciones digitales en los que he
+            participado y desarrollado.
+          </p>
+          <div className="w-12 h-1 bg-primary rounded mt-5" />
+        </div>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {projects.map((p, i) => (
-            <div key={i} className="project-card bg-surface rounded-xl p-6 flex flex-col">
-              {p.image && (
+            <article
+              key={p.title}
+              className="project-card project-enter bg-surface rounded-2xl p-5 flex flex-col overflow-hidden"
+              style={{ animationDelay: `${i * 100}ms` }}
+            >
+              <div className="relative overflow-hidden rounded-xl mb-5">
+                {p.image && (
                   <img
                     src={p.image}
                     alt={p.title}
-                    className="w-full h-48 object-cover rounded-lg mb-4"
+                    loading="lazy"
+                    className="project-image w-full h-48 object-cover"
                   />
                 )}
+                {p.featured && (
+                  <span className="absolute top-3 left-3 flex items-center gap-1.5 bg-primary text-white text-xs font-medium px-3 py-1.5 rounded-full shadow">
+                    <Sparkles size={13} />
+                    Proyecto destacado
+                  </span>
+                )}
+              </div>
 
-              <h3 className="font-display font-semibold text-text text-lg mb-2">{p.title}</h3>
-              <p className="text-text/70 text-sm leading-relaxed flex-1 mb-4">{p.desc}</p>
-              <div className="flex flex-wrap gap-2 mb-5">
-                {p.stack.map(t => <span key={t} className="pill">{t}</span>)}
+              <h3 className="font-display font-semibold text-text text-lg mb-2">
+                {p.title}
+              </h3>
+
+              <p className="text-text/70 text-sm leading-relaxed flex-1 mb-5">
+                {p.desc}
+              </p>
+
+              <div className="flex flex-wrap gap-2 mb-6">
+                {p.stack.map((t) => (
+                  <span key={t} className="pill">
+                    {t}
+                  </span>
+                ))}
               </div>
-              <div className="flex gap-4 mt-auto">
+
+              <div className="flex items-center gap-5 mt-auto pt-4 border-t border-text/10">
                 {p.github && (
-                    <a
-                      href={p.github}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="flex items-center gap-1.5 text-muted hover:text-text text-sm transition-colors"
-                    >
-                      <GitFork size={15} />
-                      Código
-                    </a>
-                  )}
+                  <a
+                    href={p.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-1.5 text-muted hover:text-text text-sm transition-colors"
+                  >
+                    <GitFork size={15} />
+                    Código
+                  </a>
+                )}
+
                 {p.demo && (
-  <a
-    href={p.demo}
-    target="_blank"
-    rel="noopener noreferrer"
-    className="flex items-center gap-1.5 text-accent hover:text-accent/70 text-sm transition-colors"
-  >
-    <ExternalLink size={15} />
-    Demo
-  </a>
-)}
+                  <a
+                    href={p.demo}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-1.5 text-accent hover:text-accent/70 text-sm transition-colors"
+                  >
+                    <ExternalLink size={15} />
+                    Visitar sitio
+                  </a>
+                )}
               </div>
-            </div>
+            </article>
           ))}
         </div>
       </div>
     </section>
-  )
+  );
 }
